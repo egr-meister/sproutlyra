@@ -1,0 +1,23 @@
+node_modules/
+.expo/
+dist/
+web-build/
+android/
+ios/
+
+# Keystores and secrets must never be committed
+*.p12
+*.jks
+*.keystore
+release.keystore
+
+# Local env
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Logs
+npm-debug.*
+*.log
